@@ -42,15 +42,54 @@ I focus on **clean code, reliability, and user-centered design**.
 
 ## 🔹 **Highlighted Projects**
 
-### **📱 eKeep — 100k+ Users (Production App)**
-A multilingual financial/social application rebuilt from scratch.  
-Includes polls, galleries, charts, notifications, SSO, offline mode, PWA, and Sentry monitoring.
+### 📱 ekeep.app — Finance & Social Platform (Private)
+Flutter • Firebase • Offline-First • CI/CD
 
-### **🍽 Food Ordering App (Database Final Project)**
-Role-based system (Admin, Manager, Customer) built with complete ERD, SQL stored procedures, ordering workflows, and full UI.
+A large-scale finance & social hybrid application with 100K+ active users, used by communities and enterprise clients.
 
-### **📚 LeadLearn**
-Educational app with modular architecture, clean UI, and Flutter best practices.
+My role:
+- Rebuilt the entire mobile app using Flutter
+- Designed custom charting and financial visualization components
+- Implemented offline-first architecture with seamless sync
+- Built real-time notifications, feeds, polls, and group finance features
+- Integrated Firebase (Auth, Firestore, FCM, Crashlytics)
+- Set up CI/CD pipelines and production monitoring
+
+📌 Private production codebase  
+📌 Android, PWA shipped — iOS in progress
+
+### 🛠 Persian Localization Tool for Flutter (Open Source)
+Dart CLI • Flutter • Localization • ARB
+
+A production-ready CLI tool built to extract and replace hard-coded Persian (Farsi) strings in large Flutter codebases.
+
+Why it exists:  
+While localizing a real production app, I found no reliable way to safely migrate hard-coded Persian strings to Flutter’s ARB localization system — so I built one.
+
+Key features:
+- Extracts Persian strings with high accuracy
+- Safely replaces them using ARB-based localization
+- Automatic backup creation (zero-risk operation)
+- Idempotent and safe to run multiple times
+- Scales to thousands of lines of Flutter code
+
+📌 Actively used in production  
+🔗 Repository: https://github.com/AmirrezaSedghamiz/Persian-Localization-Tool-For-Flutter
+
+### 🧠 Persian LLM Fine-Tuning (Research Project)
+Python • PyTorch • HuggingFace • QLoRA
+
+Research-focused fine-tuning of Microsoft’s Phi-2 language model on large-scale Persian datasets using QLoRA for resource-efficient training.
+
+Scope & learnings:
+- Fine-tuned on 7M+ Persian samples
+- Streaming data pipelines for memory-efficient training
+- Resource-constrained GPU/CPU management
+- RTL Persian text handling and evaluation
+- Personality and language-constraint prompting
+
+📌 Research / experimental project  
+🔗 Repository: https://github.com/AmirrezaSedghamiz/Phi2-microsoft-model-finetuning
 
 ---
 
