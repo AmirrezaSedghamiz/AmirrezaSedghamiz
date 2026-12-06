@@ -1,121 +1,31 @@
-<p align="center">
-  <img src="GitProfileBanner.png" alt="Amirreza Sedghamiz – Flutter & AI Developer" width="80%" />
-</p>
+# Amirreza Sedghamiz
 
-<!-- Header Typing Animation -->
-<h2 align="center">
-  <img src="https://readme-typing-svg.demolab.com/?lines=Flutter+Developer;Mobile+Engineer;Clean+Architecture+Enthusiast;Building+Reliable+Apps+That+Scale&center=true&width=500&height=45">
-</h2>
+**Software Engineer — AI Systems, Backend & Mobile**  
+Shiraz, Iran · `amir7007.sed@gmail.com`
+
+Software engineer working across **Python/Django & .NET backends**, **RAG & local-LLM tooling**, and **Flutter / native Android apps**.
 
 ---
 
-# 👋 Hi, I'm **Amirreza Sedghamiz**
+### Selected Open-Source Projects
 
-### **Flutter Developer • Mobile Engineer • Software Problem-Solver**
+* **[Voice-Ai-Desktop-Assistant](https://github.com/AmirrezaSedghamiz/Voice-Ai-Desktop-Assistant)** — Offline Windows voice assistant (`faster-whisper`, `llama.cpp`, `piper-tts`) built to run on 4 GB VRAM GPUs, with OS process/VRAM throttling, allowlisted tool execution, bilingual (EN/FA) SQLite FTS5 memory, `pytest` coverage, and an automated evaluation harness.
+* **[Persian-Localization-Tool-For-Flutter](https://github.com/AmirrezaSedghamiz/Persian-Localization-Tool-For-Flutter)** — Dart static AST and data-flow analysis CLI (`package:analyzer`) that discovers custom Flutter widgets, extracts hardcoded Persian strings into `.arb` files, and rewrites Dart source code.
+* **[Cluedo-Unity](https://github.com/AmirrezaSedghamiz/Cluedo-Unity)** — First-person 3D time-loop detective game in Unity 6 / C# (`.NET Standard 2.1`) with a pure-C# causal event engine, an 8-criteria procedural mystery solvability validator, and NUnit EditMode tests.
+* **[food-reserve](https://github.com/erf04/food-reserve)** — University/organization meal reservation platform (Flutter + Django) where I built the Flutter mobile client and co-developed backend APIs.
 
-I’m a Flutter developer with **4+ years of experience**, specializing in building scalable, production-ready mobile apps.  
-I’ve delivered applications used by **100k+ active users**, multiple freelance client apps, and university projects with real architecture and database logic.
+### Private & Commercial Systems (Summaries)
 
-I focus on **clean code, reliability, and user-centered design**.
-
----
-
-## 🔹 **What I Do**
-- Cross-platform development with **Flutter (Android/iOS/Web)**
-- Custom UI/UX components & responsive layouts  
-- REST API integration & Firebase services  
-- State management (**Provider**)  
-- Offline-first applications & caching  
-- Sentry analytics, crash monitoring & debugging  
-- CI/CD automation and build pipelines  
-- Experimenting with **LLM fine-tuning & NLP**
+* **StudyLM** *(Python, Django 5, Channels, Celery, PostgreSQL/pgvector, Redis, MinIO, Docker)* — AI study workspace backend with hybrid `pgvector` + full-text search, CrossEncoder reranking, isolated Celery queues for OCR vs. LLM calls, WebSocket streaming, and lock-ordered credit billing.
+* **Adton** *(Kotlin, Jetpack Compose, Material 3, Navigation 3, Socket.IO, GitHub Actions)* — Native Android reward-ad app with real-time Socket.IO verification, multi-store Gradle flavors, JUnit tests, and automated R8 release CI.
+* **KonkoorMate (RAG & Search)** *(C#, .NET 8, SignalR, Qdrant, Ollama)* — Hybrid dense+sparse Qdrant RAG pipeline and 7.5s-timeout web-search fallback for real-time AI tutoring.
+* **EduLM Frontend** *(React 19, TypeScript, Zustand, TanStack Query, IndexedDB)* — Built the two-tier LRU + IndexedDB cache, reconnecting WebSocket client, KaTeX/BiDi math rendering, and 12-view admin/observability portal.
+* **AI Digital Menu SaaS** *(Django 5.1, Celery, Docker)* — Multi-tenant restaurant SaaS backend with tenant-scoped RBAC, per-restaurant AI token budgets, and automated tenant-isolation tests.
 
 ---
 
-## 🔹 **Tech Stack**
+### Core Stack
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,androidstudio,java,git,github,sqlite,vscode" height="40"/>
-</p>
-
----
-
-## 🔹 **Highlighted Projects**
-
-### 📱 ekeep.app — Finance & Social Platform (Private)
-Flutter • Firebase • Offline-First • CI/CD
-
-A large-scale finance & social hybrid application with 100K+ active users, used by communities and enterprise clients.
-
-My role:
-- Rebuilt the entire mobile app using Flutter
-- Designed custom charting and financial visualization components
-- Implemented offline-first architecture with seamless sync
-- Built real-time notifications, feeds, polls, and group finance features
-- Integrated Firebase (Auth, Firestore, FCM, Crashlytics)
-- Set up CI/CD pipelines and production monitoring
-
-📌 Private production codebase  
-📌 Android, PWA shipped — iOS in progress
-
-### 🛠 Persian Localization Tool for Flutter (Open Source)
-Dart CLI • Flutter • Localization • ARB
-
-A production-ready CLI tool built to extract and replace hard-coded Persian (Farsi) strings in large Flutter codebases.
-
-Why it exists:  
-While localizing a real production app, I found no reliable way to safely migrate hard-coded Persian strings to Flutter’s ARB localization system — so I built one.
-
-Key features:
-- Extracts Persian strings with high accuracy
-- Safely replaces them using ARB-based localization
-- Automatic backup creation (zero-risk operation)
-- Idempotent and safe to run multiple times
-- Scales to thousands of lines of Flutter code
-
-📌 Actively used in production  
-🔗 Repository: https://github.com/AmirrezaSedghamiz/Persian-Localization-Tool-For-Flutter
-
-### 🧠 Persian LLM Fine-Tuning (Research Project)
-Python • PyTorch • HuggingFace • QLoRA
-
-Research-focused fine-tuning of Microsoft’s Phi-2 language model on large-scale Persian datasets using QLoRA for resource-efficient training.
-
-Scope & learnings:
-- Fine-tuned on 7M+ Persian samples
-- Streaming data pipelines for memory-efficient training
-- Resource-constrained GPU/CPU management
-- RTL Persian text handling and evaluation
-- Personality and language-constraint prompting
-
-📌 Research / experimental project  
-🔗 Repository: https://github.com/AmirrezaSedghamiz/Phi2-microsoft-model-finetuning
-
----
-
-## 🔹 **GitHub Analytics**
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AmirrezaSedghamiz&show_icons=true&hide_border=true&theme=default" height="150">
-  <img src="https://streak-stats.demolab.com/?user=AmirrezaSedghamiz&theme=default&hide_border=true" height="150">
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=AmirrezaSedghamiz&theme=flat&no-frame=true&no-bg=true&margin-w=10" />
-</p>
-
----
-
-## 🔹 **Visitor Counter**
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=AmirrezaSedghamiz&label=Profile+Views&color=0A0A0A&style=flat">
-</p>
-
----
-
-## 🔹 **Contact**
-📫 Email: **amir7007.sed@gmail.com**  
-🌐 LinkedIn: [linkedin.com/in/amirreza-sedghamiz](https://linkedin.com/in/amirreza-sedghamiz)
-
----
-
+* **Backend & AI:** Python, Django, DRF, Channels, Celery, PostgreSQL (`pgvector`), Qdrant, Redis, SQLite (FTS5), `llama.cpp`, `faster-whisper`, `sentence-transformers`, C# / .NET 8, SignalR, EF Core
+* **Mobile:** Flutter, Dart (`flutter_bloc`, `flutter_riverpod`, `provider`, `dio`, `package:analyzer`), Kotlin, Jetpack Compose, Navigation 3, Retrofit, Socket.IO
+* **Frontend & Infra:** TypeScript, React, Next.js, Tailwind CSS, Docker & Docker Compose, GitHub Actions, Nginx, `pytest`, JUnit, NUnit
